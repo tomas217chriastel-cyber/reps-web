@@ -1,0 +1,1 @@
+(self.__p??={})["land-TV"]={"land:TV":{"t":["Funafuti|Savave Village|Tanrake Village|Toga Village|Asau Village|Kulia Village","s~|IvsO~u@a^`hAyo@zr@{z@yrCbjAbsAkuA","421111"],"r":[["Tuvalu","m~|IztOQWGUBQFW?_@Ai@MXAn@QXCRNP","u~{IdsM\\u@DSm@f@E@CPARDH","yk{IjwNNACYOa@OW","m_wIxbJR[IASPOf@","_kyIp}JLYWDOF@F","ek~IljQBj@@i@HYC@","sjwIzhKIYG?@J","wh~I|fQIFIZ@BHYHK"]],"d":[]}}

@@ -1,0 +1,1 @@
+(self.__p??={})["land-TK"]={"land:TK":{"t":["Nukunonu|Atafu Village|Fale old settlement","nsnI~}Pvh@ch@inAts@","110"],"r":[["Tokelau","ljmIvgQPWJYOHMLGPAPB@","j{oIhvO`@k@UPQTGTHX"]],"d":[]}}

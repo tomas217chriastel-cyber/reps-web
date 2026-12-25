@@ -1,0 +1,1 @@
+(self.__p??={})["land-CW"]={"land:CW":{"t":["Willemstad|Bandariba|Bandabou|St. Michiel|Santa Rosa|Sint Michiel Liber","jpeCstVmBx@rMeJkC`G_Fr@fEaA","654433"],"r":[["Curaçao","xieCcsVgAfAIPPJh@Fp@Bf@Cr@WfBgAfB]`Ae@x@m@Xk@Lg@`@Md@A^KX_@|@aBTOZMVQF[CgABe@Na@KQIGI@IHuAb@c@Tc@^Wb@S|AQf@iAbAuAh@{Fz@[PKVEh@OV"]],"d":[]}}

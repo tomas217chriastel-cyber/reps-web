@@ -1,0 +1,1 @@
+(self.__p??={})["land-IO"]={"land:IO":{"t":["","",""],"r":[["British Indian Ocean Territory","gplCnlMSUCOIT@LDNNPx@p@TLJw@KqBLo@LKj@WPCPKh@y@YBaBbAYVKn@JhDSQ","gqlCzeMUb@HZTXH`@AXGPPYBOEO_@}@Ro@f@m@`@w@SL","sijCfbKGOIKKGOARl@JH","ydjChnK?UAGIGCN@H","ydkC~rITOS@ED","qbkChiIS]BPDF","_dkChfIQEDHB@","kjjCx~KW?LDD?","{pkCdfIFIAEE?","y`lC~kISQDJDB"]],"d":[]}}
